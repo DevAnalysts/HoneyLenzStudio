@@ -1,0 +1,8 @@
+{
+  "name": "Premium Photography Studio",
+  "description": "Honey Lenz Studio - A luxury-inspired, premium photography studio website displaying weddings, engagement, corporate, fashion, and destination portfolios, complete with interactive pricing, a packages comparator, and a session booking system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
